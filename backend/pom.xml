@@ -16,17 +16,17 @@
     <version>1.0.0-SNAPSHOT</version>
     <packaging>pom</packaging>
     <name>NexusHR - AI-Enabled HR Platform</name>
-    <description>Enterprise HR & Workforce Intelligence Platform</description>
+   <description>Enterprise HR &amp; Workforce Intelligence Platform</description>
 
     <modules>
         <module>common-lib</module>
         <module>auth-service</module>
         <module>employee-service</module>
         <module>attendance-service</module>
-        <module>payroll-service</module>
+        
         <module>performance-service</module>
         <module>notification-service</module>
-        <module>ai-service</module>
+        
         <module>recruitment-service</module>
         <module>api-gateway</module>
     </modules>
@@ -103,6 +103,10 @@
             <artifactId>spring-boot-starter-test</artifactId>
             <scope>test</scope>
         </dependency>
+        <dependency>
+    <groupId>org.springframework.boot</groupId>
+    <artifactId>spring-boot-starter-security</artifactId>
+</dependency>
     </dependencies>
 
     <build>
